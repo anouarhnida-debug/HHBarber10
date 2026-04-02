@@ -1,0 +1,86 @@
+CONTROL DE LA SILLA 3D
+
+1. POSICION
+
+Archivo:
+C:\Users\hp\Desktop\HKpeinados\components\BarberLanding.tsx
+
+Linea aproximada:
+222
+
+Codigo actual:
+<div className="chair-model-shell mt-28 mr-[-80px] xl:mr-[-140px]">
+
+Que hace cada parte:
+- mt-28 = baja la silla
+- mr-[-80px] = mueve la silla a la derecha
+- xl:mr-[-140px] = la mueve aun mas a la derecha en pantallas grandes
+
+Ejemplos:
+- mas abajo: mt-36, mt-44
+- mas a la derecha: mr-[-120px], mr-[-160px]
+
+
+2. TAMANO
+
+Archivo:
+C:\Users\hp\Desktop\HKpeinados\app\globals.css
+
+Lineas aproximadas:
+109-113
+
+Codigo actual:
+.chair-model-shell {
+  position: relative;
+  width: 1200px;
+  height: 1410px;
+}
+
+Que hace:
+- width = ancho del modelo
+- height = alto del modelo
+
+Ejemplos:
+- mas grande:
+  width: 1400px;
+  height: 1650px;
+
+- mas pequena:
+  width: 900px;
+  height: 1050px;
+
+
+3. SOMBRA
+
+Archivo:
+C:\Users\hp\Desktop\HKpeinados\app\globals.css
+
+Lineas aproximadas:
+125-135
+
+Codigo actual:
+.chair-model-shadow {
+  position: absolute;
+  left: 50%;
+  bottom: 140px;
+  z-index: 1;
+  width: 640px;
+  height: 120px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.08) 72%, transparent 78%);
+  filter: blur(30px);
+  transform: translateX(-50%);
+}
+
+Que puedes tocar:
+- bottom = sube o baja la sombra
+- width = ancho de la sombra
+- height = alto de la sombra
+- blur = difuminado
+
+
+RESUMEN RAPIDO
+
+- Para mover la silla: components/BarberLanding.tsx
+- Para cambiar el tamano: app/globals.css
+- Para ajustar la sombra: app/globals.css
